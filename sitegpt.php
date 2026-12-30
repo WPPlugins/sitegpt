@@ -1,16 +1,16 @@
 <?php
 /**
  * Plugin Name: SiteGPT - AI Chatbot
- * Plugin URI: https://sitegpt.ai/wordpress
+ * Plugin URI: https://sitegpt.ai/wordpress-plugin
  * Description: Add an intelligent AI chatbot to your WordPress site. Boost customer engagement and support with advanced conversational AI that learns from your content.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: SiteGPT
  * Author URI: https://sitegpt.ai
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: sitegpt-ai-chatbot
  * Requires at least: 4.0
- * Tested up to: 7.1
+ * Tested up to: 7.2
  * Requires PHP: 7.0
  */
 
@@ -68,7 +68,7 @@ class SiteGPTChatbot {
     
     public function settings_section_callback() {
         echo '<p>Configure your SiteGPT chatbot settings below.</p>';
-        echo '<p><strong>Note:</strong> You need a SiteGPT account to use this plugin. <a href="https://sitegpt.ai" target="_blank">Sign up for free</a> to create your chatbot.</p>';
+        echo '<p><strong>Note:</strong> You need a SiteGPT account to use this plugin. <a href="https://sitegpt.ai" target="_blank">Start a 7-day free trial</a> to create your chatbot.</p>';
         echo '<p><strong>Privacy Notice:</strong> This plugin loads external scripts from SiteGPT.ai and may collect visitor data for chat functionality. Please review your privacy policy accordingly.</p>';
         echo '<p><strong>External Service:</strong> By using this plugin, you agree to SiteGPT\'s <a href="https://sitegpt.ai/terms" target="_blank">Terms of Service</a> and <a href="https://sitegpt.ai/privacy" target="_blank">Privacy Policy</a>.</p>';
     }
